@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+  </head>
+  <body>
+    <center>
+      <p>
+        <input type="text" placeholder="Where are you?" size="50" />
+        <button><font size="4">Search</font></button>
+      </p>
+
+      <br /><br />
+
+      <h1><font size="7">Biarritz</font></h1>
+
+      <p>
+        <font size="5">
+          Wednesday 12:57, heavy rain<br />
+          Humidity: <strong>87%</strong>, Wind: <strong>22km/h</strong>
+        </font>
+      </p>
+
+      <p><font size="6">🌧️ 14°C</font></p>
+
+      <p>
+        <font size="5">
+          Wed 🌧️<br />
+          12°C - 18°C
+          <br /><br />
+          Thu ⛅<br />
+          14°C - 18°C
+          <br /><br />
+          Fri ⛅<br />
+          14°C - 18°C
+          <br /><br />
+          Sat ⛅<br />
+          15°C - 18°C
+          <br /><br />
+          Sun 🌧️<br />
+          13°C - 18°C
+        </font>
+      </p>
+
+      <br /><br /><br /><br /><br />
+
+      <p>
+        <font size="4">
+          This project was coded by
+          <a href="https://github.com/aliciademendieta">Alice</a>
+        </font>
+      </p>
+    </center>
+  </body>
+</html>
